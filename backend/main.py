@@ -27,7 +27,10 @@ app = FastAPI(
 # Configure CORS for frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Allow all origins for deployment (or specify your Vercel domain)
+    allow_origins=[
+        "http://localhost:3000",
+        "https://agentic-scientific-debugger.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
