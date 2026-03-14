@@ -171,8 +171,8 @@ export default function AnalysisReport({ analysis, error }: AnalysisReportProps)
                                         <td className="px-4 py-3 text-gray-900">{assessment.conclusion}</td>
                                         <td className="px-4 py-3">
                                             <span className={`badge ${assessment.reliability.includes('UNRELIABLE') ? 'badge-critical' :
-                                                    assessment.reliability.includes('PARTIALLY') ? 'badge-medium' :
-                                                        'badge-low'
+                                                assessment.reliability.includes('PARTIALLY') ? 'badge-medium' :
+                                                    'badge-low'
                                                 }`}>
                                                 {assessment.reliability.replace('_', ' ')}
                                             </span>
@@ -189,6 +189,8 @@ export default function AnalysisReport({ analysis, error }: AnalysisReportProps)
                     <p className="text-sm text-gray-700">{analysis.confidence_in_diagnosis}</p>
                 </div>
             </div>
+
+
         </div>
     );
 }
